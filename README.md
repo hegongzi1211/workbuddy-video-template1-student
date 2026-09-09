@@ -1,3 +1,12 @@
+# 何公子开源视频 Skill 集合
+
+本仓库收录可直接安装的 WorkBuddy 视频模板 Skill（Remotion 工程 + Skill 定义，均已剥离原作者音色 / 头像 / 成片，开箱即用）。
+
+- [`dynamic-avatar-video-template/`](./dynamic-avatar-video-template/) —— 竖屏动态头像知识分享视频模板（1080×1440 / 30fps），头像 / 品牌 / 配音全部可配置占位。
+- `skill/` + `template/`（下方原文） —— 视频模板1 学员版。
+
+---
+
 # 何公子视频模板1 · 学员版 Skill（开源分发包）
 
 把何公子的竖屏短视频模板（Remotion + 本地 Voicebox / 火山引擎云端配音 + Whisper 字幕打轴）做成可自己安装的 WorkBuddy Skill，学员在自己的机器上跑通「脚本 → 数据 → 配音 → 字幕 → 渲染」全流程。

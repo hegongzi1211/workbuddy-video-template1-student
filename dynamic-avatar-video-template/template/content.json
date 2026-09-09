@@ -1,0 +1,1770 @@
+{
+  "coverDurationFrames": 1,
+  "avatar": {
+    "src": "avatar/your-avatar.mp4",
+    "durationFrames": 515
+  },
+  "audio": {
+    "src": "audio/narration.wav"
+  },
+  "layoutSeed": "wb-models-pick-20260903-v1",
+  "postNarrationHoldFrames": 30,
+  "scenes": [
+    {
+      "kind": "hook",
+      "title": "WorkBuddy 十个模型怎么选",
+      "subtitle": "按岗位挑模型，别再用错工具",
+      "durationFrames": 114,
+      "caption": "",
+      "cover": {
+        "titleLines": [
+          "WorkBuddy 十个模型",
+          "到底怎么选"
+        ],
+        "highlight": "按岗位挑模型",
+        "description": "两张表讲清什么任务用哪个模型",
+        "rightBadge": {
+          "top": "WorkBuddy",
+          "bottom": "模型指南"
+        },
+        "panelLabel": "这期讲什么",
+        "panelItems": [
+          {
+            "label": "01",
+            "title": "十个模型",
+            "subtitle": "按任务分类"
+          },
+          {
+            "label": "02",
+            "title": "岗位搭配",
+            "subtitle": "按工作选人"
+          },
+          {
+            "label": "03",
+            "title": "直接抄作业",
+            "subtitle": "新手照表用",
+            "color": "#ff3796"
+          }
+        ],
+        "ctaText": "WorkBuddy · 十个模型选型指南"
+      },
+      "opening": {
+        "switchFrame": 68,
+        "problemTitleLines": [
+          "模型越更新",
+          "越不会选"
+        ],
+        "problemHighlight": "WorkBuddy 十个模型到底该开哪个",
+        "problemDescription": "这期给你两张表，按岗位和任务直接挑对工具",
+        "pressureItems": [
+          "模型太多",
+          "场景复杂",
+          "容易用错"
+        ],
+        "verdictLabel": "核心误区",
+        "verdict": "只盯着参数，不看岗位需求",
+        "solutionPrefix": "正确做法",
+        "solutionNumber": "2",
+        "solutionSuffix": "张表选型",
+        "result": [
+          "模型",
+          "岗位",
+          "任务",
+          "组合"
+        ]
+      },
+      "sfx": [
+        {
+          "id": "breath-whoosh",
+          "event": "opening-switch"
+        }
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "十个模型全景",
+      "subtitle": "按任务分十类",
+      "durationFrames": 248,
+      "layoutIntent": "list",
+      "component": "wall",
+      "props": {
+        "toolName": "WorkBuddy",
+        "title": "十个模型全景",
+        "cards": [
+          {
+            "title": "混元 Hy3",
+            "color": "#16ceb0"
+          },
+          {
+            "title": "DeepSeek-V4-Flash",
+            "color": "#00d7ff"
+          },
+          {
+            "title": "DeepSeek-V4-Pro",
+            "color": "#7c5cff"
+          },
+          {
+            "title": "GLM-5.2",
+            "color": "#ffb020"
+          },
+          {
+            "title": "GLM-5v-Turbo",
+            "color": "#ff3796"
+          },
+          {
+            "title": "MiniMax-M3",
+            "color": "#16ceb0"
+          },
+          {
+            "title": "MiniMax-m2.7",
+            "color": "#00d7ff"
+          },
+          {
+            "title": "Kimi-K3",
+            "color": "#7c5cff"
+          },
+          {
+            "title": "Kimi-K2.7-Code",
+            "color": "#ffb020"
+          },
+          {
+            "title": "Kimi-K2.6 / Auto",
+            "color": "#ff3796"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "01",
+        "title": "模型全景",
+        "subtitle": "十类任务对应",
+        "cueText": "总原则"
+      },
+      "cards": [
+        {
+          "label": "01",
+          "title": "模型全景",
+          "subtitle": "十类任务对应",
+          "cueText": "总原则"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "免费日常型",
+      "subtitle": "混元 Hy3",
+      "durationFrames": 112,
+      "layoutIntent": "showcase",
+      "component": "browser",
+      "props": {
+        "toolName": "混元 Hy3",
+        "url": "workbuddy.cn/chat",
+        "pageTitle": "混元 Hy3 · 腾讯思考模型",
+        "pageSub": "256K 上下文 · 限时免费 · 推理强",
+        "blocks": [
+          {
+            "kind": "title",
+            "text": "核心优势"
+          },
+          {
+            "kind": "text",
+            "text": "办公、周报、会议纪要、日常推理"
+          },
+          {
+            "kind": "chip",
+            "text": "全员日常首选",
+            "accent": "#16ceb0"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "02",
+        "title": "免费日常型",
+        "subtitle": "混元 Hy3",
+        "cueText": "混元"
+      },
+      "cards": [
+        {
+          "label": "02",
+          "title": "免费日常型",
+          "subtitle": "混元 Hy3",
+          "cueText": "混元"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "短平快型",
+      "subtitle": "DeepSeek-V4-Flash",
+      "durationFrames": 119,
+      "layoutIntent": "showcase",
+      "component": "form",
+      "props": {
+        "toolName": "DeepSeek-V4-Flash",
+        "title": "短平快任务",
+        "fields": [
+          {
+            "label": "上下文",
+            "value": "1M",
+            "kind": "text"
+          },
+          {
+            "label": "特点",
+            "value": "速度快 · 成本低",
+            "kind": "text"
+          },
+          {
+            "label": "适合",
+            "value": "写消息 / 起大纲 / 小红书文案",
+            "kind": "text"
+          },
+          {
+            "label": "推荐岗位",
+            "value": "运营 / 销售 / 行政",
+            "kind": "select"
+          }
+        ],
+        "saveText": "选这个模型"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "03",
+        "title": "短平快型",
+        "subtitle": "DeepSeek 快版",
+        "cueText": "快版模型"
+      },
+      "cards": [
+        {
+          "label": "03",
+          "title": "短平快型",
+          "subtitle": "DeepSeek 快版",
+          "cueText": "快版模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "专业创作型",
+      "subtitle": "DeepSeek-V4-Pro",
+      "durationFrames": 112,
+      "layoutIntent": "showcase",
+      "component": "form",
+      "props": {
+        "toolName": "DeepSeek-V4-Pro",
+        "title": "长文档与正式创作",
+        "fields": [
+          {
+            "label": "上下文",
+            "value": "1M",
+            "kind": "text"
+          },
+          {
+            "label": "特点",
+            "value": "逻辑强 · 文笔自然",
+            "kind": "text"
+          },
+          {
+            "label": "适合",
+            "value": "长文档精读 / 方案 / 正式报告",
+            "kind": "text"
+          },
+          {
+            "label": "推荐岗位",
+            "value": "市场 / 财务 / 管理 / 产品",
+            "kind": "select"
+          }
+        ],
+        "saveText": "选这个模型"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "04",
+        "title": "专业创作型",
+        "subtitle": "DeepSeek 专业版",
+        "cueText": "专业版模型"
+      },
+      "cards": [
+        {
+          "label": "04",
+          "title": "专业创作型",
+          "subtitle": "DeepSeek 专业版",
+          "cueText": "专业版模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "编程分析型",
+      "subtitle": "GLM-5.2",
+      "durationFrames": 100,
+      "layoutIntent": "showcase",
+      "component": "code",
+      "props": {
+        "toolName": "GLM-5.2",
+        "filename": "task.py",
+        "tabs": [
+          "脚本",
+          "数据"
+        ],
+        "codeLines": [
+          [
+            "# 1M 上下文 · 编程 Agent 强"
+          ],
+          [
+            "写脚本、跑数据分析、流程复现"
+          ],
+          [
+            "程序员和数据分析优先选它"
+          ]
+        ],
+        "runLog": [
+          "[GLM-5.2] 已读取 3200 行数据",
+          "[GLM-5.2] 流程复现完成 · 输出报告",
+          "✓ 长程任务已处理"
+        ],
+        "progressMeta": "1M 上下文 · 已就绪",
+        "runHeadLabel": "RUNNING"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "05",
+        "title": "编程分析型",
+        "subtitle": "GLM-5.2",
+        "cueText": "编程模型"
+      },
+      "cards": [
+        {
+          "label": "05",
+          "title": "编程分析型",
+          "subtitle": "GLM-5.2",
+          "cueText": "编程模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "识图解析型",
+      "subtitle": "GLM-5v-Turbo",
+      "durationFrames": 106,
+      "layoutIntent": "showcase",
+      "component": "phone",
+      "props": {
+        "toolName": "GLM-5v-Turbo",
+        "appName": "识图",
+        "appSub": "发票 / 截图 / 设计稿",
+        "items": [
+          {
+            "title": "发票识别",
+            "desc": "财务报销直接提取"
+          },
+          {
+            "title": "截图转文字",
+            "desc": "表格、票据一键转结构"
+          },
+          {
+            "title": "设计稿解析",
+            "desc": "UI 稿转需求描述",
+            "badge": "多模态"
+          }
+        ],
+        "tabBar": [
+          "图片",
+          "文档",
+          "表格"
+        ]
+      },
+      "_card": {
+        "label": "06",
+        "title": "识图解析型",
+        "subtitle": "GLM-5v-Turbo",
+        "cueText": "识图模型"
+      },
+      "cards": [
+        {
+          "label": "06",
+          "title": "识图解析型",
+          "subtitle": "GLM-5v-Turbo",
+          "cueText": "识图模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "多模态混合型",
+      "subtitle": "MiniMax-M3",
+      "durationFrames": 99,
+      "layoutIntent": "showcase",
+      "component": "phone",
+      "props": {
+        "toolName": "MiniMax-M3",
+        "appName": "多模态",
+        "appSub": "文 / 图 / 视频理解",
+        "items": [
+          {
+            "title": "原生多模态",
+            "desc": "文图视频一起处理"
+          },
+          {
+            "title": "深度思考",
+            "desc": "复杂图文推理"
+          },
+          {
+            "title": "工具调用",
+            "desc": "可联动外部能力",
+            "badge": "强"
+          }
+        ],
+        "tabBar": [
+          "图文",
+          "视频",
+          "分析"
+        ]
+      },
+      "_card": {
+        "label": "07",
+        "title": "多模态混合型",
+        "subtitle": "MiniMax-M3",
+        "cueText": "多模态模型"
+      },
+      "cards": [
+        {
+          "label": "07",
+          "title": "多模态混合型",
+          "subtitle": "MiniMax-M3",
+          "cueText": "多模态模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "批量归档型",
+      "subtitle": "MiniMax-m2.7",
+      "durationFrames": 109,
+      "layoutIntent": "list",
+      "component": "list",
+      "props": {
+        "toolName": "MiniMax-m2.7",
+        "title": "原生 Agent · 稳定高性价比",
+        "items": [
+          {
+            "title": "批量任务",
+            "desc": "一次处理多份文件"
+          },
+          {
+            "title": "长文本生成",
+            "desc": "报告、文章、总结"
+          },
+          {
+            "title": "文件归档",
+            "desc": "自动分类整理"
+          }
+        ],
+        "foot": "行政、运营、教师场景优先考虑"
+      },
+      "_card": {
+        "label": "08",
+        "title": "批量归档型",
+        "subtitle": "MiniMax-m2.7",
+        "cueText": "批处理模型"
+      },
+      "cards": [
+        {
+          "label": "08",
+          "title": "批量归档型",
+          "subtitle": "MiniMax-m2.7",
+          "cueText": "批处理模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "长程科研型",
+      "subtitle": "Kimi-K3",
+      "durationFrames": 113,
+      "layoutIntent": "showcase",
+      "component": "browser",
+      "props": {
+        "toolName": "Kimi-K3",
+        "url": "workbuddy.cn/chat",
+        "pageTitle": "Kimi-K3 · 长程自主任务",
+        "pageSub": "前端开发 · 科研推理 · 知识工作",
+        "blocks": [
+          {
+            "kind": "title",
+            "text": "擅长工作"
+          },
+          {
+            "kind": "text",
+            "text": "做网页 / 落地页 / 知识工作 / 科研"
+          },
+          {
+            "kind": "chip",
+            "text": "长程自主",
+            "accent": "#16ceb0"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "09",
+        "title": "长程科研型",
+        "subtitle": "Kimi-K3",
+        "cueText": "长程模型"
+      },
+      "cards": [
+        {
+          "label": "09",
+          "title": "长程科研型",
+          "subtitle": "Kimi-K3",
+          "cueText": "长程模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "代码优化型",
+      "subtitle": "Kimi-K2.7-Code",
+      "durationFrames": 114,
+      "layoutIntent": "showcase",
+      "component": "code",
+      "props": {
+        "toolName": "Kimi-K2.7-Code",
+        "filename": "main.ts",
+        "tabs": [
+          "代码",
+          "Debug"
+        ],
+        "codeLines": [
+          [
+            "// 多模态 · 编程场景优化"
+          ],
+          [
+            "写代码、查 bug、改程序"
+          ],
+          [
+            "程序员和数据分析优先"
+          ]
+        ],
+        "runLog": [
+          "[Kimi-K2.7-Code] 读取代码 482 行",
+          "[Kimi-K2.7-Code] 发现 2 处潜在 bug",
+          "✓ 修改建议已生成"
+        ],
+        "progressMeta": "编程场景 · 已就绪",
+        "runHeadLabel": "CODING"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "10",
+        "title": "代码优化型",
+        "subtitle": "Kimi-K2.7-Code",
+        "cueText": "代码模型"
+      },
+      "cards": [
+        {
+          "label": "10",
+          "title": "代码优化型",
+          "subtitle": "Kimi-K2.7-Code",
+          "cueText": "代码模型"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "日常兜底型",
+      "subtitle": "Kimi-K2.6 + Auto 模式",
+      "durationFrames": 165,
+      "layoutIntent": "list",
+      "component": "wall",
+      "props": {
+        "toolName": "WorkBuddy",
+        "title": "日常兜底组合",
+        "cards": [
+          {
+            "title": "Kimi-K2.6",
+            "color": "#16ceb0"
+          },
+          {
+            "title": "Auto 模式",
+            "color": "#00d7ff"
+          },
+          {
+            "title": "多模态日常",
+            "color": "#ff3796"
+          },
+          {
+            "title": "自动调度",
+            "color": "#ffb020"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "11",
+        "title": "日常兜底型",
+        "subtitle": "Kimi-K2.6 + Auto",
+        "cueText": "自动模式"
+      },
+      "cards": [
+        {
+          "label": "11",
+          "title": "日常兜底型",
+          "subtitle": "Kimi-K2.6 + Auto",
+          "cueText": "自动模式"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "按岗位选模型",
+      "subtitle": "直接照表配",
+      "durationFrames": 76,
+      "layoutIntent": "showcase",
+      "component": "browser",
+      "props": {
+        "toolName": "WorkBuddy",
+        "url": "workbuddy.cn/models/guide",
+        "pageTitle": "按岗位选模型",
+        "pageSub": "岗位 · 任务 · 推荐模型",
+        "blocks": [
+          {
+            "kind": "title",
+            "text": "选型表"
+          },
+          {
+            "kind": "text",
+            "text": "9 类岗位 × 2-3 个推荐模型"
+          },
+          {
+            "kind": "chip",
+            "text": "照表抄作业",
+            "accent": "#16ceb0"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "12",
+        "title": "岗位选型表",
+        "subtitle": "按岗位照表配",
+        "cueText": "岗位搭配"
+      },
+      "cards": [
+        {
+          "label": "12",
+          "title": "岗位选型表",
+          "subtitle": "按岗位照表配",
+          "cueText": "岗位搭配"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "新媒体 / 小红书博主",
+      "subtitle": "快写 + 图文分析",
+      "durationFrames": 142,
+      "layoutIntent": "list",
+      "component": "list",
+      "props": {
+        "toolName": "岗位推荐",
+        "title": "新媒体运营 / 小红书博主",
+        "items": [
+          {
+            "title": "主要任务",
+            "desc": "写笔记、写文案、分析海报"
+          },
+          {
+            "title": "推荐组合",
+            "desc": "DeepSeek-V4-Flash + MiniMax-M3"
+          }
+        ],
+        "foot": "Flash 快写文案，M3 做图文混合分析"
+      },
+      "_card": {
+        "label": "13",
+        "title": "新媒体/小红书",
+        "subtitle": "快写+图文分析",
+        "cueText": "新媒体"
+      },
+      "cards": [
+        {
+          "label": "13",
+          "title": "新媒体/小红书",
+          "subtitle": "快写+图文分析",
+          "cueText": "新媒体"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "行政 / 文秘",
+      "subtitle": "免费日常 + 识图 + 批量",
+      "durationFrames": 122,
+      "layoutIntent": "list",
+      "component": "list",
+      "props": {
+        "toolName": "岗位推荐",
+        "title": "行政 / 文秘",
+        "items": [
+          {
+            "title": "主要任务",
+            "desc": "会议纪要、周报、发票、归档"
+          },
+          {
+            "title": "推荐组合",
+            "desc": "混元 Hy3 + GLM-5v-Turbo + MiniMax-m2.7"
+          }
+        ],
+        "foot": "免费日常 + 识图 + 批量归档"
+      },
+      "_card": {
+        "label": "14",
+        "title": "行政/文秘",
+        "subtitle": "免费+识图+批量",
+        "cueText": "行政文秘"
+      },
+      "cards": [
+        {
+          "label": "14",
+          "title": "行政/文秘",
+          "subtitle": "免费+识图+批量",
+          "cueText": "行政文秘"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "财务 / 市场 / 销售",
+      "subtitle": "识图 + 报告 + 竞品",
+      "durationFrames": 123,
+      "layoutIntent": "comparison",
+      "component": "compare",
+      "props": {
+        "toolName": "岗位推荐",
+        "leftTitle": "财务",
+        "leftRows": [
+          "发票识别",
+          "报表分析",
+          "GLM-5v-Turbo + DS-V4-Pro"
+        ],
+        "rightTitle": "市场 / 销售",
+        "rightRows": [
+          "方案 / 行业报告",
+          "竞品分析",
+          "DS-V4-Pro + MiniMax-M3"
+        ],
+        "vsLabel": "岗位"
+      },
+      "_card": {
+        "label": "15",
+        "title": "财务/市场/销售",
+        "subtitle": "识图与报告",
+        "cueText": "财务"
+      },
+      "cards": [
+        {
+          "label": "15",
+          "title": "财务/市场/销售",
+          "subtitle": "识图与报告",
+          "cueText": "财务"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "程序员 / 数据分析",
+      "subtitle": "代码 + 长程任务",
+      "durationFrames": 134,
+      "layoutIntent": "showcase",
+      "component": "code",
+      "props": {
+        "toolName": "岗位推荐",
+        "filename": "dev.sh",
+        "tabs": [
+          "开发",
+          "分析"
+        ],
+        "codeLines": [
+          [
+            "# 程序员 / 数据分析"
+          ],
+          [
+            "Kimi-K2.7-Code + GLM-5.2"
+          ],
+          [
+            "写代码查 bug / 数据分析 / 流程复现"
+          ]
+        ],
+        "runLog": [
+          "[推荐] Kimi-K2.7-Code 处理代码场景",
+          "[推荐] GLM-5.2 处理长程数据分析",
+          "✓ 岗位模型组合已确定"
+        ],
+        "progressMeta": "编程 + 数据 · 已就绪",
+        "runHeadLabel": "RECOMMENDED"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "16",
+        "title": "程序员/数据分析",
+        "subtitle": "代码+长程任务",
+        "cueText": "程序员"
+      },
+      "cards": [
+        {
+          "label": "16",
+          "title": "程序员/数据分析",
+          "subtitle": "代码+长程任务",
+          "cueText": "程序员"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "产品经理 / 创业者",
+      "subtitle": "长文 + 原型 + PRD",
+      "durationFrames": 130,
+      "layoutIntent": "showcase",
+      "component": "form",
+      "props": {
+        "toolName": "岗位推荐",
+        "title": "产品经理 / 创业者",
+        "fields": [
+          {
+            "label": "主要任务",
+            "value": "原型页 / PRD / 长文",
+            "kind": "text"
+          },
+          {
+            "label": "推荐组合",
+            "value": "Kimi-K3 + DeepSeek-V4-Pro",
+            "kind": "text"
+          },
+          {
+            "label": "分工",
+            "value": "K3 做网页和知识工作 / Pro 写正式文档",
+            "kind": "text"
+          }
+        ],
+        "saveText": "确认选型"
+      },
+      "sfx": [
+        {
+          "id": "light-whoosh",
+          "event": "scene-enter"
+        }
+      ],
+      "_card": {
+        "label": "17",
+        "title": "产品经理/创业者",
+        "subtitle": "长文+原型",
+        "cueText": "产品经理"
+      },
+      "cards": [
+        {
+          "label": "17",
+          "title": "产品经理/创业者",
+          "subtitle": "长文+原型",
+          "cueText": "产品经理"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "教师 / 培训 / 设计师",
+      "subtitle": "课件与设计稿解析",
+      "durationFrames": 342,
+      "layoutIntent": "comparison",
+      "component": "compare",
+      "props": {
+        "toolName": "岗位推荐",
+        "leftTitle": "教师 / 培训",
+        "leftRows": [
+          "课件整理",
+          "长文精读",
+          "混元 Hy3 + MiniMax-m2.7"
+        ],
+        "rightTitle": "设计师",
+        "rightRows": [
+          "设计稿解析",
+          "落地页",
+          "GLM-5v-Turbo + Kimi-K3"
+        ],
+        "vsLabel": "岗位"
+      },
+      "_card": {
+        "label": "18",
+        "title": "教师/培训/设计师",
+        "subtitle": "课件与设计稿",
+        "cueText": "教师和培训"
+      },
+      "cards": [
+        {
+          "label": "18",
+          "title": "教师/培训/设计师",
+          "subtitle": "课件与设计稿",
+          "cueText": "教师和培训"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "电商 / 自由职业",
+      "subtitle": "多面手三件套",
+      "durationFrames": 67,
+      "layoutIntent": "list",
+      "component": "list",
+      "props": {
+        "toolName": "岗位推荐",
+        "title": "电商 / 自由职业",
+        "items": [
+          {
+            "title": "多面手日常",
+            "desc": "文案、图片、客服、报表"
+          },
+          {
+            "title": "推荐三件套",
+            "desc": "混元 Hy3 + DS-V4-Flash + MiniMax-M3"
+          }
+        ],
+        "foot": "免费日常 + 快写 + 图文分析"
+      },
+      "_card": {
+        "label": "19",
+        "title": "电商/自由职业",
+        "subtitle": "多面手三件套",
+        "cueText": "自由职业"
+      },
+      "cards": [
+        {
+          "label": "19",
+          "title": "电商/自由职业",
+          "subtitle": "多面手三件套",
+          "cueText": "自由职业"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "structure",
+      "layoutVariant": "auto",
+      "caption": "",
+      "title": "一句话总结",
+      "subtitle": "按岗位挑模型最靠谱",
+      "durationFrames": 97,
+      "layoutIntent": "result",
+      "component": "summary",
+      "props": {
+        "toolName": "WorkBuddy",
+        "items": [
+          {
+            "label": "模型",
+            "title": "10 个",
+            "color": "#16ceb0"
+          },
+          {
+            "label": "岗位",
+            "title": "9 类",
+            "color": "#00d7ff"
+          },
+          {
+            "label": "原则",
+            "title": "按任务配",
+            "color": "#ff3796"
+          },
+          {
+            "label": "结果",
+            "title": "少走弯路",
+            "color": "#ffb020"
+          }
+        ],
+        "bigTitle": "按岗位挑模型",
+        "highlight": "比追新模型靠谱"
+      },
+      "_card": {
+        "label": "20",
+        "title": "一句话总结",
+        "subtitle": "按岗位挑模型",
+        "cueText": "一句话总结"
+      },
+      "cards": [
+        {
+          "label": "20",
+          "title": "一句话总结",
+          "subtitle": "按岗位挑模型",
+          "cueText": "一句话总结"
+        }
+      ],
+      "cueFrames": [
+        0
+      ]
+    },
+    {
+      "kind": "comment",
+      "title": "还是不会选？",
+      "subtitle": "评论区聊聊你的岗位",
+      "durationFrames": 141,
+      "caption": "",
+      "keyword": "下期接着讲",
+      "offer": "评论区聊聊你的岗位。关注我，我们下期接着讲。",
+      "cueFrames": [
+        0,
+        59
+      ],
+      "sfx": [
+        {
+          "id": "pop",
+          "event": "comment-keyword"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "关注我",
+      "subtitle": "学习更多 AI 知识",
+      "durationFrames": 90,
+      "src": "outro/locked-outro.mp4",
+      "audioSrc": "outro/outro-voice-dynamic-avatar.wav",
+      "caption": ""
+    }
+  ],
+  "captions": [
+    {
+      "startFrame": 1,
+      "endFrame": 76,
+      "text": "WorkBuddy 现在一口气上了十个模型",
+      "raw": [
+        {
+          "startFrame": 1,
+          "endFrame": 76,
+          "text": "WorkBuddy 现在一口气上了十个模型"
+        }
+      ]
+    },
+    {
+      "startFrame": 76,
+      "endFrame": 114,
+      "text": "，很多人一开口就懵。",
+      "raw": [
+        {
+          "startFrame": 76,
+          "endFrame": 114,
+          "text": "，很多人一开口就懵。"
+        }
+      ]
+    },
+    {
+      "startFrame": 114,
+      "endFrame": 185,
+      "text": "其实不用全记住，先记住一个总原则，",
+      "raw": [
+        {
+          "startFrame": 114,
+          "endFrame": 185,
+          "text": "其实不用全记住，先记住一个总原则，"
+        }
+      ]
+    },
+    {
+      "startFrame": 185,
+      "endFrame": 226,
+      "text": "按任务选就不会错。",
+      "raw": [
+        {
+          "startFrame": 185,
+          "endFrame": 226,
+          "text": "按任务选就不会错。"
+        }
+      ]
+    },
+    {
+      "startFrame": 226,
+      "endFrame": 311,
+      "text": "我们先把十个模型，按能干的活分成十类来讲。",
+      "raw": [
+        {
+          "startFrame": 226,
+          "endFrame": 311,
+          "text": "我们先把十个模型，按能干的活分成十类来讲。"
+        }
+      ]
+    },
+    {
+      "startFrame": 311,
+      "endFrame": 362,
+      "text": "第一类免费日常型，办公、周报、",
+      "raw": [
+        {
+          "startFrame": 311,
+          "endFrame": 362,
+          "text": "第一类免费日常型，办公、周报、"
+        }
+      ]
+    },
+    {
+      "startFrame": 362,
+      "endFrame": 422,
+      "text": "会议纪要这些，优先用混元，",
+      "raw": [
+        {
+          "startFrame": 362,
+          "endFrame": 422,
+          "text": "会议纪要这些，优先用混元，"
+        }
+      ]
+    },
+    {
+      "startFrame": 422,
+      "endFrame": 474,
+      "text": "免费又省心，日常首选。",
+      "raw": [
+        {
+          "startFrame": 422,
+          "endFrame": 474,
+          "text": "免费又省心，日常首选。"
+        }
+      ]
+    },
+    {
+      "startFrame": 474,
+      "endFrame": 536,
+      "text": "第二类快版模型，写消息、起大纲、",
+      "raw": [
+        {
+          "startFrame": 474,
+          "endFrame": 536,
+          "text": "第二类快版模型，写消息、起大纲、"
+        }
+      ]
+    },
+    {
+      "startFrame": 536,
+      "endFrame": 593,
+      "text": "小红书文案，图的就是一个快。",
+      "raw": [
+        {
+          "startFrame": 536,
+          "endFrame": 593,
+          "text": "小红书文案，图的就是一个快。"
+        }
+      ]
+    },
+    {
+      "startFrame": 593,
+      "endFrame": 668,
+      "text": "第三类专业版模型，长文档和正式方案，",
+      "raw": [
+        {
+          "startFrame": 593,
+          "endFrame": 668,
+          "text": "第三类专业版模型，长文档和正式方案，"
+        }
+      ]
+    },
+    {
+      "startFrame": 668,
+      "endFrame": 705,
+      "text": "交给它文笔更稳。",
+      "raw": [
+        {
+          "startFrame": 668,
+          "endFrame": 705,
+          "text": "交给它文笔更稳。"
+        }
+      ]
+    },
+    {
+      "startFrame": 705,
+      "endFrame": 750,
+      "text": "第四类编程模型，写脚本、",
+      "raw": [
+        {
+          "startFrame": 705,
+          "endFrame": 750,
+          "text": "第四类编程模型，写脚本、"
+        }
+      ]
+    },
+    {
+      "startFrame": 750,
+      "endFrame": 805,
+      "text": "跑数据分析，直接选编程模型。",
+      "raw": [
+        {
+          "startFrame": 750,
+          "endFrame": 805,
+          "text": "跑数据分析，直接选编程模型。"
+        }
+      ]
+    },
+    {
+      "startFrame": 805,
+      "endFrame": 858,
+      "text": "第五类识图模型，发票、截图、",
+      "raw": [
+        {
+          "startFrame": 805,
+          "endFrame": 858,
+          "text": "第五类识图模型，发票、截图、"
+        }
+      ]
+    },
+    {
+      "startFrame": 858,
+      "endFrame": 911,
+      "text": "设计稿，交给它直接解析。",
+      "raw": [
+        {
+          "startFrame": 858,
+          "endFrame": 911,
+          "text": "设计稿，交给它直接解析。"
+        }
+      ]
+    },
+    {
+      "startFrame": 911,
+      "endFrame": 974,
+      "text": "第六类多模态模型，文图视频一起处理，",
+      "raw": [
+        {
+          "startFrame": 911,
+          "endFrame": 974,
+          "text": "第六类多模态模型，文图视频一起处理，"
+        }
+      ]
+    },
+    {
+      "startFrame": 974,
+      "endFrame": 1010,
+      "text": "用多模态最顺手。",
+      "raw": [
+        {
+          "startFrame": 974,
+          "endFrame": 1010,
+          "text": "用多模态最顺手。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1010,
+      "endFrame": 1085,
+      "text": "第七类批处理模型，一次处理多份文件、",
+      "raw": [
+        {
+          "startFrame": 1010,
+          "endFrame": 1085,
+          "text": "第七类批处理模型，一次处理多份文件、"
+        }
+      ]
+    },
+    {
+      "startFrame": 1085,
+      "endFrame": 1119,
+      "text": "自动归档，就靠它。",
+      "raw": [
+        {
+          "startFrame": 1085,
+          "endFrame": 1119,
+          "text": "自动归档，就靠它。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1119,
+      "endFrame": 1184,
+      "text": "第八类长程模型，做网页、跑科研、",
+      "raw": [
+        {
+          "startFrame": 1119,
+          "endFrame": 1184,
+          "text": "第八类长程模型，做网页、跑科研、"
+        }
+      ]
+    },
+    {
+      "startFrame": 1184,
+      "endFrame": 1232,
+      "text": "知识工作，交给长程模型。",
+      "raw": [
+        {
+          "startFrame": 1184,
+          "endFrame": 1232,
+          "text": "知识工作，交给长程模型。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1232,
+      "endFrame": 1304,
+      "text": "第九类代码模型，写代码、查 bug、",
+      "raw": [
+        {
+          "startFrame": 1232,
+          "endFrame": 1304,
+          "text": "第九类代码模型，写代码、查 bug、"
+        }
+      ]
+    },
+    {
+      "startFrame": 1304,
+      "endFrame": 1346,
+      "text": "改程序，用代码模型。",
+      "raw": [
+        {
+          "startFrame": 1304,
+          "endFrame": 1346,
+          "text": "改程序，用代码模型。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1346,
+      "endFrame": 1400,
+      "text": "第十类自动模式，拿不准的时候，",
+      "raw": [
+        {
+          "startFrame": 1346,
+          "endFrame": 1400,
+          "text": "第十类自动模式，拿不准的时候，"
+        }
+      ]
+    },
+    {
+      "startFrame": 1400,
+      "endFrame": 1467,
+      "text": "直接开自动模式让它自己挑。",
+      "raw": [
+        {
+          "startFrame": 1400,
+          "endFrame": 1467,
+          "text": "直接开自动模式让它自己挑。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1467,
+      "endFrame": 1511,
+      "text": "好，十个模型讲完了。",
+      "raw": [
+        {
+          "startFrame": 1467,
+          "endFrame": 1511,
+          "text": "好，十个模型讲完了。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1511,
+      "endFrame": 1587,
+      "text": "接下来我们按岗位搭配，直接给你配好的组合。",
+      "raw": [
+        {
+          "startFrame": 1511,
+          "endFrame": 1587,
+          "text": "接下来我们按岗位搭配，直接给你配好的组合。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1587,
+      "endFrame": 1666,
+      "text": "新媒体和小红书博主，快版模型写文案，",
+      "raw": [
+        {
+          "startFrame": 1587,
+          "endFrame": 1666,
+          "text": "新媒体和小红书博主，快版模型写文案，"
+        }
+      ]
+    },
+    {
+      "startFrame": 1666,
+      "endFrame": 1729,
+      "text": "多模态模型做图文分析。",
+      "raw": [
+        {
+          "startFrame": 1666,
+          "endFrame": 1729,
+          "text": "多模态模型做图文分析。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1729,
+      "endFrame": 1778,
+      "text": "行政文秘，混元做日常，",
+      "raw": [
+        {
+          "startFrame": 1729,
+          "endFrame": 1778,
+          "text": "行政文秘，混元做日常，"
+        }
+      ]
+    },
+    {
+      "startFrame": 1778,
+      "endFrame": 1851,
+      "text": "识图模型处理发票，批处理模型归档。",
+      "raw": [
+        {
+          "startFrame": 1778,
+          "endFrame": 1851,
+          "text": "识图模型处理发票，批处理模型归档。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1851,
+      "endFrame": 1925,
+      "text": "财务和市场销售，识图模型核发票，",
+      "raw": [
+        {
+          "startFrame": 1851,
+          "endFrame": 1925,
+          "text": "财务和市场销售，识图模型核发票，"
+        }
+      ]
+    },
+    {
+      "startFrame": 1925,
+      "endFrame": 1974,
+      "text": "专业版模型写报告，组合着用。",
+      "raw": [
+        {
+          "startFrame": 1925,
+          "endFrame": 1974,
+          "text": "专业版模型写报告，组合着用。"
+        }
+      ]
+    },
+    {
+      "startFrame": 1974,
+      "endFrame": 2052,
+      "text": "程序员和数据分析，代码模型写程序，",
+      "raw": [
+        {
+          "startFrame": 1974,
+          "endFrame": 2052,
+          "text": "程序员和数据分析，代码模型写程序，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2052,
+      "endFrame": 2108,
+      "text": "编程模型跑数据，分工明确。",
+      "raw": [
+        {
+          "startFrame": 2052,
+          "endFrame": 2108,
+          "text": "编程模型跑数据，分工明确。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2108,
+      "endFrame": 2179,
+      "text": "产品经理和创业者，长程模型做网页，",
+      "raw": [
+        {
+          "startFrame": 2108,
+          "endFrame": 2179,
+          "text": "产品经理和创业者，长程模型做网页，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2179,
+      "endFrame": 2238,
+      "text": "专业版模型写方案，搭得很快。",
+      "raw": [
+        {
+          "startFrame": 2179,
+          "endFrame": 2238,
+          "text": "专业版模型写方案，搭得很快。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2238,
+      "endFrame": 2293,
+      "text": "教师和培训，混元整理课件，",
+      "raw": [
+        {
+          "startFrame": 2238,
+          "endFrame": 2293,
+          "text": "教师和培训，混元整理课件，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2293,
+      "endFrame": 2366,
+      "text": "批处理模型出长文，省下不少时间。",
+      "raw": [
+        {
+          "startFrame": 2293,
+          "endFrame": 2366,
+          "text": "批处理模型出长文，省下不少时间。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2366,
+      "endFrame": 2517,
+      "text": "设计师，识图模型解析设计稿，",
+      "raw": [
+        {
+          "startFrame": 2366,
+          "endFrame": 2517,
+          "text": "设计师，识图模型解析设计稿，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2517,
+      "endFrame": 2580,
+      "text": "长程模型做落地页，配合着来。",
+      "raw": [
+        {
+          "startFrame": 2517,
+          "endFrame": 2580,
+          "text": "长程模型做落地页，配合着来。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2580,
+      "endFrame": 2581,
+      "text": "电商和自由职业，混元打底，",
+      "raw": [
+        {
+          "startFrame": 2580,
+          "endFrame": 2581,
+          "text": "电商和自由职业，混元打底，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2581,
+      "endFrame": 2596,
+      "text": "快版模型写文案，多模态模型做图。",
+      "raw": [
+        {
+          "startFrame": 2581,
+          "endFrame": 2596,
+          "text": "快版模型写文案，多模态模型做图。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2596,
+      "endFrame": 2647,
+      "text": "这九类岗位先对号入座。",
+      "raw": [
+        {
+          "startFrame": 2596,
+          "endFrame": 2647,
+          "text": "这九类岗位先对号入座。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2647,
+      "endFrame": 2690,
+      "text": "一句话总结，模型不在多，",
+      "raw": [
+        {
+          "startFrame": 2647,
+          "endFrame": 2690,
+          "text": "一句话总结，模型不在多，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2690,
+      "endFrame": 2744,
+      "text": "按岗位和任务配对，才最省事。",
+      "raw": [
+        {
+          "startFrame": 2690,
+          "endFrame": 2744,
+          "text": "按岗位和任务配对，才最省事。"
+        }
+      ]
+    },
+    {
+      "startFrame": 2744,
+      "endFrame": 2803,
+      "text": "如果你还纠结，评论区聊聊你的岗位，",
+      "raw": [
+        {
+          "startFrame": 2744,
+          "endFrame": 2803,
+          "text": "如果你还纠结，评论区聊聊你的岗位，"
+        }
+      ]
+    },
+    {
+      "startFrame": 2803,
+      "endFrame": 2855,
+      "text": "我们下期接着讲。",
+      "raw": [
+        {
+          "startFrame": 2803,
+          "endFrame": 2855,
+          "text": "我们下期接着讲。"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "你的名字",
+    "tag": "YOURBRAND"
+  }
+}

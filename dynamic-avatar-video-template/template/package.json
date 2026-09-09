@@ -1,0 +1,39 @@
+{
+  "name": "dynamic-avatar-video-template",
+  "version": "1.0.0",
+  "description": "Open-source Remotion template for vertical dynamic-avatar knowledge videos (1080x1440, 30fps).",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "4.0.486",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.486"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.486",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.19.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "voicebox:ready": "python3 scripts/ensure_voicebox.py",
+    "check:narration": "python3 scripts/validate_narration.py narration.txt",
+    "build:narration": "python3 scripts/run_narration_build.py",
+    "build:captions": "python3 scripts/build_captions.py",
+    "check:sync": "node scripts/verify-sync.mjs",
+    "guard:sync": "python3 scripts/guard_sync.py",
+    "preview:cover": "npm run check:sync && remotion still src/index.ts DynamicAvatarTemplate out/cover-clean.png --frame=0",
+    "render": "node scripts/pick-layout.mjs && npm run guard:sync && npm run check:sync && remotion render src/index.ts DynamicAvatarTemplate out/dynamic-avatar-template.mp4",
+    "render:preview": "node scripts/pick-layout.mjs && npm run guard:sync && npm run check:sync && remotion render src/index.ts DynamicAvatarTemplate out/preview-15s.mp4 --frames=0-449",
+    "preview:data": "remotion render src/index.ts DynamicAvatarDataExample out/data-driven-preview.mp4 --frames=0-449 --video-bitrate=2M",
+    "still:data": "remotion still src/index.ts DynamicAvatarDataExample out/data-driven-still.png --frame=420",
+    "lint": "eslint src && tsc --noEmit"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

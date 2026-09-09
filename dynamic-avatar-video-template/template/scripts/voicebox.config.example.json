@@ -1,0 +1,9 @@
+{
+  "_comment": "复制本文件为 scripts/voicebox.config.json 并填入你自己的 Voicebox 音色档案。所有字段均可被同名环境变量 VOICEBOX_<KEY> 覆盖。",
+  "profile_id": "YOUR_VOICEBOX_PROFILE_ID",
+  "profile_name": "",
+  "reference_sample_id": "",
+  "reference_text_sha256": "",
+  "reference_audio_sha256": "",
+  "data_dir": "~/Library/Application Support/sh.voicebox.app"
+}

@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "id": "example-knowledge-workflow",
+    "title": "把复杂任务拆成可执行流程",
+    "layoutSeed": "neutral-workflow-example"
+  },
+  "avatar": {
+    "src": "avatar/your-avatar.mp4",
+    "durationFrames": 515
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 120,
+      "title": "复杂任务为什么总是拖延？",
+      "subtitle": "问题通常不在执行，而在拆解方式",
+      "enterPreset": "word-reveal",
+      "transitionPreset": "line-wipe"
+    },
+    {
+      "id": "overview",
+      "type": "overview",
+      "durationInFrames": 210,
+      "title": "先看完整结构",
+      "subtitle": "从目标到交付，一共四个阶段",
+      "visualMode": "focus-list",
+      "items": [
+        {
+          "title": "确认目标",
+          "description": "明确最终交付物",
+          "cueFrame": 18
+        },
+        {
+          "title": "拆分步骤",
+          "description": "把任务变成行动",
+          "cueFrame": 72
+        },
+        {
+          "title": "设置检查点",
+          "description": "每一步都有结果",
+          "cueFrame": 126
+        },
+        {
+          "title": "完成交付",
+          "description": "统一检查后输出",
+          "cueFrame": 180
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "type": "steps",
+      "durationInFrames": 180,
+      "title": "三步开始执行",
+      "subtitle": "每次只处理一个明确动作",
+      "visualMode": "progress-path",
+      "contentPreset": "focus-switch",
+      "items": [
+        {
+          "title": "输入",
+          "description": "收集必要材料",
+          "cueFrame": 18
+        },
+        {
+          "title": "处理",
+          "description": "按顺序完成动作",
+          "cueFrame": 72
+        },
+        {
+          "title": "输出",
+          "description": "检查并交付结果",
+          "cueFrame": 126
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "type": "process",
+      "durationInFrames": 180,
+      "title": "让信息沿流程移动",
+      "subtitle": "输入、处理、输出要清楚分层",
+      "visualMode": "isometric-flow",
+      "items": [
+        {
+          "title": "原始信息",
+          "description": "来源与目标",
+          "cueFrame": 18
+        },
+        {
+          "title": "规则处理",
+          "description": "筛选与组合",
+          "cueFrame": 72
+        },
+        {
+          "title": "可用结果",
+          "description": "直接进入下一步",
+          "cueFrame": 126
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "type": "comparison",
+      "durationInFrames": 150,
+      "title": "两种执行方式",
+      "subtitle": "对比之后，差异会更直观",
+      "visualMode": "split-screen",
+      "items": [
+        {
+          "title": "临时处理",
+          "description": "每次从头开始",
+          "cueFrame": 18
+        },
+        {
+          "title": "固定流程",
+          "description": "重复任务直接复用",
+          "cueFrame": 90
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "type": "number",
+      "durationInFrames": 150,
+      "title": "把结果变成指标",
+      "subtitle": "关键数字需要被单独突出",
+      "visualMode": "counter",
+      "items": [
+        {
+          "title": "处理时间",
+          "description": "平均耗时",
+          "value": "12分钟",
+          "cueFrame": 18
+        },
+        {
+          "title": "完成率",
+          "description": "稳定交付",
+          "value": "96%",
+          "cueFrame": 90
+        }
+      ]
+    },
+    {
+      "id": "screenshot",
+      "type": "screenshot",
+      "durationInFrames": 150,
+      "title": "界面内容要成为主视觉",
+      "subtitle": "截图场景优先展示真实操作结果",
+      "visualMode": "device-stack",
+      "media": {
+        "kind": "screenshot",
+        "src": "images/skillhub-interface.png"
+      },
+      "items": [
+        {
+          "title": "定位区域",
+          "description": "先看到完整界面",
+          "cueFrame": 18
+        },
+        {
+          "title": "聚焦重点",
+          "description": "再强调关键操作",
+          "cueFrame": 90
+        }
+      ]
+    },
+    {
+      "id": "diagram",
+      "type": "diagram",
+      "durationInFrames": 180,
+      "title": "关系结构需要被画出来",
+      "subtitle": "节点、路径和结果逐步建立",
+      "visualMode": "hologram-network",
+      "items": [
+        {
+          "title": "节点一",
+          "description": "信息来源",
+          "cueFrame": 18
+        },
+        {
+          "title": "节点二",
+          "description": "处理中心",
+          "cueFrame": 72
+        },
+        {
+          "title": "节点三",
+          "description": "结果出口",
+          "cueFrame": 126
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "durationInFrames": 120,
+      "title": "需要完整执行模板？",
+      "subtitle": "把复杂任务变成清晰步骤",
+      "keyword": "流程",
+      "offer": "领取可直接复用的任务拆解模板"
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "durationInFrames": 90,
+      "title": "关注",
+      "media": {
+        "kind": "video",
+        "src": "outro/locked-outro.mp4",
+        "audioSrc": "outro/outro-voice-dynamic-avatar.wav"
+      }
+    }
+  ]
+}

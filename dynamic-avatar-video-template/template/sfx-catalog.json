@@ -1,0 +1,142 @@
+{
+  "page-flip": {
+    "src": "sfx/page-flip.mp3",
+    "sourceName": "8月翻书声.mp3",
+    "sha256": "d05da4b6ab06a631858a0bc1754b8df38552cedd2af71468a17493fbe777c15d",
+    "purpose": "章节翻页、知识点切换",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 3,
+    "maxPlaybackFrames": 34
+  },
+  "breath-whoosh": {
+    "src": "sfx/breath-whoosh.mp3",
+    "sourceName": "“呼”的转场音效.mp3",
+    "sha256": "71fa1599dade935a8c7279e9ee6e370b0bf3c6d3a71fed1f6a88668117ceb321",
+    "purpose": "开场问题切换到解决方案",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 9,
+    "maxPlaybackFrames": 42
+  },
+  "swipe": {
+    "src": "sfx/swipe.mp3",
+    "sourceName": "唰 音效.mp3",
+    "sha256": "e45ee4ea6256ea97d9c58fa796309f74880e6c4a7a9bef7f8877d2474fd7edf9",
+    "purpose": "横向擦除、前后对比切换",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 2,
+    "maxPlaybackFrames": 16
+  },
+  "pop": {
+    "src": "sfx/pop.mp3",
+    "sourceName": "啵1.mp3",
+    "sha256": "8bd32bdb2813a2079d8bfd1624b4518148c0a5b2e7fd78e55b1a7d2f1af08df0",
+    "purpose": "关键词、评论口令出现",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 3,
+    "maxPlaybackFrames": 12
+  },
+  "double-whoosh": {
+    "src": "sfx/double-whoosh.mp3",
+    "sourceName": "嗖嗖 音效.mp3",
+    "sha256": "8944a6e1886e28f4d1d6c5cb93cfff5635d54d9f489c7cf7e6a599ab842558f6",
+    "purpose": "结果链、双阶段推进",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 10,
+    "maxPlaybackFrames": 48
+  },
+  "typing-long": {
+    "src": "sfx/typing-long.mp3",
+    "sourceName": "打字声(1).mp3",
+    "sha256": "297fe72261f5658f72e7bd9fb8c54681700301348b23e15ceb63a4369ad35a14",
+    "purpose": "较长提示词输入",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 9,
+    "maxPlaybackFrames": 72
+  },
+  "typing-short": {
+    "src": "sfx/typing-short.mp3",
+    "sourceName": "打字声.mp3",
+    "sha256": "62d263657f5bb518c63304ab01cded05ff523d86390a1510ebaf969f1a256a3b",
+    "purpose": "短提示词或命令输入",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 15,
+    "maxPlaybackFrames": 54
+  },
+  "typewriter": {
+    "src": "sfx/typewriter.mp3",
+    "sourceName": "打字机键盘敲击声.mp3",
+    "sha256": "d76014b6ef9fa8032c973582ef011a8bcbb82ae3be54ea321758e9ebbf8457db",
+    "purpose": "日志、文档逐行生成",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 7,
+    "maxPlaybackFrames": 72
+  },
+  "camera-cut": {
+    "src": "sfx/camera-cut.mp3",
+    "sourceName": "抢镜头.mp3",
+    "sha256": "f3e8eaa121a5686ee2d0d5da5ac5e5daf90a7c4ca68e6d9d6a2deb4ed561c9b3",
+    "purpose": "成果、案例或关键画面首次出现",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 4,
+    "maxPlaybackFrames": 42
+  },
+  "success-chime": {
+    "src": "sfx/success-chime.mp3",
+    "sourceName": "收银机提示声.mp3",
+    "sha256": "8506f44fcf871e43c714ef00f349617cecff6f9e3a1d6634df3d9e0a14e74816",
+    "purpose": "结果完成、指标达成",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 5,
+    "maxPlaybackFrames": 48
+  },
+  "punch-impact": {
+    "src": "sfx/punch-impact.mp3",
+    "sourceName": "砰 拳击声.mp3",
+    "sha256": "0da975666932ebe1c3063d1ecffd0455c60fbe85d6d57404527c8436ddeea9d2",
+    "purpose": "误区落锤、关键结论强调",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 3,
+    "maxPlaybackFrames": 12
+  },
+  "sci-fi-impact": {
+    "src": "sfx/sci-fi-impact.mp3",
+    "sourceName": "科幻爆炸音效.mp3",
+    "sha256": "dcb1dc970d413c5a6a279fdf188217ed7217705f27c8c81b9b407a74c82d5260",
+    "purpose": "重大反转、结论高潮",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 2,
+    "maxPlaybackFrames": 45
+  },
+  "light-whoosh": {
+    "src": "sfx/light-whoosh.mp3",
+    "sourceName": "轻快的咻.mp3",
+    "sha256": "ba047bb8c850fe48b07ea849bdd76f07c979593758ddc2459df6735d3af64fb4",
+    "purpose": "轻量转场、路线节点推进",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 3,
+    "maxPlaybackFrames": 42
+  },
+  "click": {
+    "src": "sfx/click.mp3",
+    "sourceName": "鼠标点击声.mp3",
+    "sha256": "f8f99faa1aa7cebc7bbcf6b594b20d2efff15b02fc6eaf4501dd856d4d301567",
+    "purpose": "按钮、选择、开关确认",
+    "defaultVolume": 1,
+    "maxVolume": 1,
+    "leadInFrames": 5,
+    "maxPlaybackFrames": 12
+  }
+}
