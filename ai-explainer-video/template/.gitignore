@@ -1,0 +1,18 @@
+# ===== 本地工作文件（不进仓库） =====
+# content.json 是学员从 content.example.json 复制后填写的工作副本
+content.json
+
+# tts_config.json 是学员从 tts_config.example.json 复制后填入真实密钥的配置
+tts_config.json
+
+# ===== 脚本生成的产物 =====
+# 旁白音频与合成计划（make_narration.py 生成）
+public/narration.wav
+narration_plan.json
+
+# 学员自己的头像素材（非模板自带）
+public/avatar.mp4
+public/avatar.*
+
+# 渲染输出（根 .gitignore 已忽略 out/，这里兜底）
+out/

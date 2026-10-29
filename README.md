@@ -3,6 +3,7 @@
 本仓库收录可直接安装的 WorkBuddy 视频模板 Skill（Remotion 工程 + Skill 定义，均已剥离原作者音色 / 头像 / 成片，开箱即用）。
 
 - [`dynamic-avatar-video-template/`](./dynamic-avatar-video-template/) —— 竖屏动态头像知识分享视频模板（1080×1440 / 30fps），头像 / 品牌 / 配音全部可配置占位。
+- [`ai-explainer-video/`](./ai-explainer-video/) —— 竖屏卡片式讲解视频模板（1080×1920 / 30fps / 纯白科技风），把一篇口播稿做成「标题 + 头像窗 + 内容卡 + 波形字幕」短视频；配音二选一：本机 Voicebox 或火山引擎云端，频道品牌全部占位可改。
 - `skill/` + `template/`（下方原文） —— 视频模板1 学员版。
 
 ---

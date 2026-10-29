@@ -1,0 +1,36 @@
+{
+  "_说明": "配音配置示例（单份，字段与仓库其它 skill 的 audio-pipeline.json 约定一致）。复制本文件为模板根目录下的 tts_config.json（或 audio-pipeline.json），并把 provider 切到你用的引擎、填好对应字段即可。",
+  "_重要": "二选一：provider 填 voicebox_local（本机 Voicebox 服务）或 volcengine（火山引擎云端）。不要同时生效，未用引擎的字段留空即可，脚本会忽略。",
+  "_安全": "仓库不附带任何预置音色 ID，请填入你自己的 Voicebox 档案 ID；voicebox 的 locked 必须为 true 才会被允许合成。",
+
+  "scope": "ai_explainer_video_template",
+  "provider": "voicebox_local",
+
+  "service_url": "http://127.0.0.1:17493",
+  "profile_id": "替换为你的 Voicebox 档案 ID",
+  "profile_name": "替换为你的档案名",
+  "engine": "qwen",
+  "model_name": "qwen3-tts",
+  "model_size": "1.7B",
+  "seed": 2026071201,
+  "language": "zh",
+  "generation_mode": "one_continuous_take",
+  "max_chunk_chars": 300,
+  "crossfade_ms": 40,
+  "normalize": true,
+  "locked": true,
+  "postprocess_filter": "highpass=f=80,lowpass=f=8000,speechnorm=e=6.5:r=0.0001:l=1",
+  "outro_voice": {
+    "profile_id": "替换为你的 Voicebox 档案 ID",
+    "text": "我是【你的名字】，关注我，学习更多 AI 知识。",
+    "asset": "public/generated/outro-voice.wav"
+  },
+
+  "api_key": "你的火山引擎 API Key（控制台 > API Key 管理获取，也可用环境变量 VOLCENGINE_API_KEY）",
+  "resource_id": "seed-icl-2.0",
+  "speaker_id": "icl_你的复刻音色ID 或 S_xxx",
+  "speed": 0,
+  "volume": 0,
+  "pitch": 0,
+  "sample_rate": 24000
+}

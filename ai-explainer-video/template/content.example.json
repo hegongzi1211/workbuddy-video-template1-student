@@ -1,0 +1,293 @@
+{
+  "titleMain": "WorkBuddy",
+  "titleHighlight": "一分钟自动总结爆款视频",
+  "channelTag": "AI 短视频生产力",
+  "avatarSrc": null,
+  "audioSrc": "narration.wav",
+  "audioVolume": 1,
+  "coverBrand": "WORKBUDDY · AI 短视频工作流",
+  "coverBadge": "1 分钟上手",
+  "coverPips": 3,
+  "scenes": [
+    {
+      "durationFrames": 15,
+      "kind": "cover",
+      "kicker": "AI 短视频生产力工具",
+      "heading": "WorkBuddy",
+      "headingBig": "做爆款视频的王者",
+      "subheading": "从选题到成稿，一条龙全出",
+      "subtitle": "",
+      "narration": ""
+    },
+    {
+      "durationFrames": 389,
+      "kind": "hero",
+      "kicker": "开场 · 选题从哪来",
+      "heading": "选题，一下就有了",
+      "subheading": "先让它搜今日 AI 新闻，再查公众号十万加爆款，拆同赛道对标账号",
+      "tags": [
+        "搜今日AI新闻",
+        "查公众号10万+",
+        "拆对标账号"
+      ],
+      "bullets": [
+        {
+          "title": "搜今日 AI 新闻",
+          "desc": "今天行业里在发生什么，它先给你捞回来"
+        },
+        {
+          "title": "查公众号 10 万+ 爆款",
+          "desc": "同赛道真正被转的文章，标题和角度一起给你"
+        },
+        {
+          "title": "拆对标账号，选题就有了",
+          "desc": "拆完它把能写的方向，直接摆到你面前"
+        }
+      ],
+      "subtitle": "选题，一下就有了",
+      "narration": "WorkBuddy 简直就是做爆款视频的王者。做短视频最重要的就是选题和写稿，WorkBuddy 有微信和国内生态的优势：先让它搜今日 AI 新闻，再查公众号十万加爆款，拆同赛道对标账号，选题一下就有了。"
+    },
+    {
+      "durationFrames": 113,
+      "kind": "hero",
+      "kicker": "一条龙 · 从选题到成稿",
+      "heading": "从选题分析到发布文案，一条龙全出",
+      "subheading": "你只负责判断和调性，剩下的它先跑一遍",
+      "tags": [
+        "选题分析",
+        "口播稿",
+        "字幕",
+        "发布文案"
+      ],
+      "bullets": [
+        {
+          "title": "选题分析",
+          "desc": "今日热点加对标爆款，直接给能写的方向"
+        },
+        {
+          "title": "口播稿",
+          "desc": "按你选的钩子和骨架，往下写完整篇"
+        },
+        {
+          "title": "字幕和发布文案",
+          "desc": "一次出全，复制就能用"
+        }
+      ],
+      "subtitle": "从选题分析到口播稿、字幕、发布文案，一条龙全出",
+      "narration": "它从选题分析到口播稿、字幕、发布文案，一条龙全出。"
+    },
+    {
+      "durationFrames": 191,
+      "kind": "hook",
+      "opening": {
+        "switchFrame": 97,
+        "problemTitleLines": [
+          "90% 的人"
+        ],
+        "problemHighlight": "只拿它当聊天框",
+        "problemDescription": "问两句、写点字就到底了，真正的用法一直没打开",
+        "pressureItems": [
+          "当搜索",
+          "当翻译",
+          "写两句",
+          "就到底",
+          "白装了"
+        ],
+        "verdictLabel": "真正用上的",
+        "verdict": "不到一成",
+        "solutionPrefix": "其实就",
+        "solutionNumber": "3",
+        "solutionSuffix": "个动作",
+        "panelItems": [
+          {
+            "label": "01",
+            "title": "开口给目标"
+          },
+          {
+            "label": "02",
+            "title": "先搜再写"
+          },
+          {
+            "label": "03",
+            "title": "先定钩子"
+          }
+        ],
+        "result": [
+          "开口给目标",
+          "先搜再写",
+          "先定钩子"
+        ]
+      },
+      "kicker": "90% · 差距在哪",
+      "heading": "但 90% 的人，只用它聊天",
+      "subheading": "根本没解锁真正的用法",
+      "subtitle": "但 90% 的人只用它聊天",
+      "narration": "但 90% 的人只用它聊天，根本没解锁真正的用法。我教你怎么跟 WorkBuddy 说，其实就三个动作。"
+    },
+    {
+      "durationFrames": 245,
+      "kind": "skill",
+      "no": "01",
+      "kicker": "ACTION 01 · 开口给目标",
+      "heading": "开口先给目标，别上来就说写稿",
+      "subheading": "说：三天涨一千粉，帮我拆策略",
+      "tags": [
+        "先给目标",
+        "拆策略",
+        "最后才写"
+      ],
+      "bullets": [
+        {
+          "title": "算转化率，要发几条",
+          "desc": "用目标倒推数量，而不是先写内容"
+        },
+        {
+          "title": "看发力点，哪里能涨",
+          "desc": "找出最可能有增量的那几处"
+        },
+        {
+          "title": "最后才开始写脚本",
+          "desc": "目标和路径都清楚了，才动手"
+        }
+      ],
+      "subtitle": "第一，开口给目标",
+      "narration": "第一，开口给目标。说：三天涨一千粉，帮我拆策略。它会先算转化率要发几条，再看哪些地方可以发力，最后才开始写脚本。"
+    },
+    {
+      "durationFrames": 316,
+      "kind": "skill",
+      "no": "02",
+      "kicker": "ACTION 02 · 先搜再写",
+      "heading": "先搜再写，别闭着眼睛编选题",
+      "subheading": "说：先查今天公众号十万加在火什么，再动笔",
+      "tags": [
+        "先搜",
+        "找角度",
+        "自带流量"
+      ],
+      "bullets": [
+        {
+          "title": "看今天什么话题在被转",
+          "desc": "先判断当下真实的热度在哪"
+        },
+        {
+          "title": "找热门文章的方向角度",
+          "desc": "不抄标题，拆它为什么会被转"
+        },
+        {
+          "title": "写出自带流量的方向",
+          "desc": "内容和热点咬上，才有自然流量"
+        }
+      ],
+      "subtitle": "第二，先搜再写",
+      "narration": "第二，先搜再写。说：先查今天公众号十万加在火什么，再动笔。它会先看今天什么话题在被转，再找热门文章的方向角度，最后写出自带流量的方向。"
+    },
+    {
+      "durationFrames": 256,
+      "kind": "skill",
+      "no": "03",
+      "kicker": "ACTION 03 · 先定钩子",
+      "heading": "先定钩子，骨架稳了再写全文",
+      "subheading": "说：先给我五个前三秒钩子，我选一个再写全文",
+      "tags": [
+        "前三秒",
+        "五个钩子",
+        "你挑一个"
+      ],
+      "bullets": [
+        {
+          "title": "先要五个前三秒钩子",
+          "desc": "让它在开头多给几个选择"
+        },
+        {
+          "title": "你挑一个",
+          "desc": "调性、语气、立场，这一步必须你来定"
+        },
+        {
+          "title": "剩下的它往下写",
+          "desc": "钩子定好，整篇骨架就有了"
+        }
+      ],
+      "subtitle": "第三，先定钩子",
+      "narration": "第三，先定钩子。说：先给我五个前三秒钩子，我选一个再写全文。钩子定好，整篇骨架就有了，你只需要挑一个，剩下的交给它往下写。"
+    },
+    {
+      "durationFrames": 89,
+      "kind": "outro",
+      "kicker": "总结 · 谁来决定",
+      "heading": "AI 给框架，你给灵魂",
+      "subheading": "过一遍判断再发，这条才真正是你的",
+      "tags": [
+        "AI 给框架",
+        "你给灵魂",
+        "过一遍再发"
+      ],
+      "bullets": [
+        {
+          "title": "AI 给框架",
+          "desc": "结构、素材、初稿，让它先跑一遍"
+        },
+        {
+          "title": "你给灵魂",
+          "desc": "判断、立场、语气，别人替代不了"
+        },
+        {
+          "title": "过一遍判断再发",
+          "desc": "发出去的每一条，都得过你自己这关"
+        }
+      ],
+      "subtitle": "AI 给框架，你给灵魂",
+      "narration": "AI 给框架，你给灵魂，过一遍判断再发。"
+    },
+    {
+      "durationFrames": 108,
+      "kind": "cta",
+      "heading": "我整理了整套技能包",
+      "subtitle": "需要的评论区打 666，我发你",
+      "narration": "我整理了整套技能包，需要的评论区打 666，我发你。",
+      "commentCta": {
+        "kicker": "评论区互动 · COMMENT",
+        "title": "我整理了整套技能包",
+        "keyword": "666",
+        "lead": "需要的评论区打",
+        "offer": "我把整套技能包发你",
+        "items": [
+          {
+            "title": "选题提示词",
+            "note": "直接抄"
+          },
+          {
+            "title": "爆款拆解流程",
+            "note": "照着跑"
+          },
+          {
+            "title": "前三秒钩子模板",
+            "note": "拿走就用"
+          }
+        ],
+        "supportText": "一条条发，不群发"
+      }
+    },
+    {
+      "durationFrames": 215,
+      "kind": "endcard",
+      "heading": "关注 你的频道",
+      "subtitle": "这三步跑顺了，选题、稿子、钩子就都齐了",
+      "narration": "这三步跑顺了，一条爆款视频的选题、稿子、钩子就都齐了。关注 你的频道，后面接着拆更多能直接上手的 AI 玩法。",
+      "endcard": {
+        "brandLine": "YOUR CHANNEL · 你的频道 · 你的Slogan",
+        "titlePrefix": "关注",
+        "titleName": "你的频道",
+        "subtitle1": "学习更多 AI 工具实战",
+        "subtitle2": "AI 工具 · 提效技巧 · 实战案例",
+        "bottomBar": "每一个都自己跑过 · 能用才留下",
+        "switchFrame": 104,
+        "curtainKicker": "收个尾",
+        "curtainLine1": "这三步跑顺了，",
+        "curtainLine2": "选题、稿子、钩子就都齐了。",
+        "curtainPips": 3
+      }
+    }
+  ],
+  "coverFoot": "你的频道名 · 你的Slogan"
+}
