@@ -8,6 +8,40 @@
 
 ---
 
+# 学员怎么装（以 `ai-explainer-video/` 为例）
+
+仓库已公开，直接 clone 即可，**无需登录授权**。两种方式任选：
+
+**方式 A · 当独立 Remotion 工程用（最省事，不依赖 WorkBuddy）**
+
+```bash
+git clone https://github.com/hegongzi1211/hegongzi.git
+cd hegongzi/ai-explainer-video/template
+npm install                                  # 装前端依赖（Remotion）
+python3 -m pip install numpy                # 字幕打轴脚本依赖（没有就建 venv）
+
+cp content.example.json content.json         # 改成你自己的稿子
+cp tts_config.example.json tts_config.json  # 选 voicebox_local 或 volcengine，填好
+python3 scripts/make_narration.py           # 合成旁白 → public/narration.wav
+python3 scripts/build_timeline.py           # 真实语音 → 字幕时间轴
+npm run render                              # → out/explainer.mp4
+```
+
+**方式 B · 当 WorkBuddy Skill 装（在 WorkBuddy 对话里调用）**
+
+把 `ai-explainer-video/` 整文件夹复制到你的 Skill 目录，重启 WorkBuddy：
+
+```bash
+# macOS
+cp -R hegongzi/ai-explainer-video ~/.workbuddy/skills/ai-explainer-video
+```
+
+装好后对话里说"用讲解视频模板做一条 XXX 的竖屏短视频"即可，详细字段见 `ai-explainer-video/SKILL.md` 与 `references/SETUP.md`。
+
+> 两种方式共用同一套 `template/`：配音二选一（本机 Voicebox `127.0.0.1:17493` 或火山引擎云端），频道品牌（页脚 / 片尾 / 封面）全是占位符，改 `content.json` 即可换成你自己的。
+
+---
+
 # 何公子视频模板1 · 学员版 Skill（开源分发包）
 
 把何公子的竖屏短视频模板（Remotion + 本地 Voicebox / 火山引擎云端配音 + Whisper 字幕打轴）做成可自己安装的 WorkBuddy Skill，学员在自己的机器上跑通「脚本 → 数据 → 配音 → 字幕 → 渲染」全流程。
